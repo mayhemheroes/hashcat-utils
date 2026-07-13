@@ -1,0 +1,5 @@
+project: hashcat-utils
+target: combipow-bin
+
+cmds:
+  - cmd: /mayhem/combipow.bin @@
